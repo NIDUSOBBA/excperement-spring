@@ -1,0 +1,14 @@
+version: '3.8'
+
+services:
+  postgres_db:
+    image: postgres
+    hostname: postgres_db
+    container_name: excperement-spring
+    restart: no
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: password
+      POSTGRES_DB: excperement-spring
+    ports:
+      - "5432:5432"

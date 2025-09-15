@@ -1,0 +1,14 @@
+databaseChangeLog:
+  - changeSet:
+      id: add_unique_constraints_to_authors_and_books
+      author: your_name
+      changes:
+        - addUniqueConstraint:
+            tableName: author
+            columnNames: name
+            constraintName: uk_author_name
+
+        - addUniqueConstraint:
+            tableName: book
+            columnNames: title
+            constraintName: uk_book_title

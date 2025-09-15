@@ -1,0 +1,20 @@
+databaseChangeLog:
+  - changeSet:
+      id: create-first-table
+      author: Aboba
+      changes:
+        - createTable:
+            tableName: author
+            columns:
+              - column:
+                  name: id
+                  type: BIGINT
+                  constraints:
+                    nullable: false
+                    primaryKey: true
+
+              - column:
+                  name: name
+                  type: VARCHAR(255)
+                  constraints:
+                    nullable: false
